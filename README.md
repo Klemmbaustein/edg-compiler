@@ -50,6 +50,6 @@ for quickly getting setup.
 
 ## Tips, Tricks, & Tutorials
 
-To further aid humans and AI agents in product development there is additional
+To further aid in product development there is additional
 documentation for tips, tricks, and tutorials that can be found in the
 [development annex](dev_annex/README.md).
